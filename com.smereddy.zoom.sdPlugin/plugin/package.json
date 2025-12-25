@@ -1,0 +1,14 @@
+{
+  "name": "streamdock-zoom-plugin",
+  "version": "1.0.0",
+  "description": "Zoom controls plugin for StreamDock/Stream Deck",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "ws": "^8.14.0"
+  },
+  "author": "smereddy",
+  "license": "MIT"
+}

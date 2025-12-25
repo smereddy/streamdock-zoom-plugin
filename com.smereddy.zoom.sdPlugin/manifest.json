@@ -1,0 +1,212 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "SDKVersion": 2,
+  "Author": "smereddy",
+  "Name": "Zoom Controls",
+  "Description": "Quick access to Zoom meeting controls - mute, video, screen share, recording, and more.",
+  "Icon": "images/zoom",
+  "URL": "https://github.com/smereddy/streamdock-zoom-plugin",
+  "Version": "1.0.0",
+  "CodePath": "plugin/index.js",
+  "Category": "Zoom",
+  "CategoryIcon": "images/zoom",
+  "Software": {
+    "MinimumVersion": "3.0"
+  },
+  "OS": [
+    {
+      "Platform": "mac",
+      "MinimumVersion": "10.15"
+    },
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Nodejs": {
+    "Version": "20",
+    "Debug": "enabled"
+  },
+  "Actions": [
+    {
+      "UUID": "com.smereddy.zoom.mute",
+      "Name": "Mute/Unmute",
+      "Tooltip": "Toggle microphone mute (Cmd+Shift+A)",
+      "Icon": "images/mute",
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "images/mute",
+          "TitleAlignment": "bottom",
+          "Title": "Mute"
+        }
+      ],
+      "SupportedInMultiActions": true
+    },
+    {
+      "UUID": "com.smereddy.zoom.video",
+      "Name": "Start/Stop Video",
+      "Tooltip": "Toggle camera on/off (Cmd+Shift+V)",
+      "Icon": "images/video",
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "images/video",
+          "TitleAlignment": "bottom",
+          "Title": "Video"
+        }
+      ],
+      "SupportedInMultiActions": true
+    },
+    {
+      "UUID": "com.smereddy.zoom.screenshare",
+      "Name": "Screen Share",
+      "Tooltip": "Start/stop screen sharing (Cmd+Shift+S)",
+      "Icon": "images/screenshare",
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "images/screenshare",
+          "TitleAlignment": "bottom",
+          "Title": "Share"
+        }
+      ],
+      "SupportedInMultiActions": true
+    },
+    {
+      "UUID": "com.smereddy.zoom.record",
+      "Name": "Start Recording",
+      "Tooltip": "Start local recording (Cmd+Shift+R)",
+      "Icon": "images/record",
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "images/record",
+          "TitleAlignment": "bottom",
+          "Title": "Record"
+        }
+      ],
+      "SupportedInMultiActions": true
+    },
+    {
+      "UUID": "com.smereddy.zoom.pauserecord",
+      "Name": "Pause Recording",
+      "Tooltip": "Pause/resume recording (Cmd+Shift+P)",
+      "Icon": "images/pause",
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "images/pause",
+          "TitleAlignment": "bottom",
+          "Title": "Pause"
+        }
+      ],
+      "SupportedInMultiActions": true
+    },
+    {
+      "UUID": "com.smereddy.zoom.participants",
+      "Name": "Participants",
+      "Tooltip": "Show/hide participants panel (Cmd+U)",
+      "Icon": "images/participants",
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "images/participants",
+          "TitleAlignment": "bottom",
+          "Title": "People"
+        }
+      ],
+      "SupportedInMultiActions": true
+    },
+    {
+      "UUID": "com.smereddy.zoom.chat",
+      "Name": "Chat",
+      "Tooltip": "Show/hide chat panel (Cmd+Shift+H)",
+      "Icon": "images/chat",
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "images/chat",
+          "TitleAlignment": "bottom",
+          "Title": "Chat"
+        }
+      ],
+      "SupportedInMultiActions": true
+    },
+    {
+      "UUID": "com.smereddy.zoom.raisehand",
+      "Name": "Raise Hand",
+      "Tooltip": "Raise/lower hand (Option+Y)",
+      "Icon": "images/hand",
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "images/hand",
+          "TitleAlignment": "bottom",
+          "Title": "Hand"
+        }
+      ],
+      "SupportedInMultiActions": true
+    },
+    {
+      "UUID": "com.smereddy.zoom.fullscreen",
+      "Name": "Full Screen",
+      "Tooltip": "Enter/exit full screen (Cmd+Shift+F)",
+      "Icon": "images/fullscreen",
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "images/fullscreen",
+          "TitleAlignment": "bottom",
+          "Title": "Full"
+        }
+      ],
+      "SupportedInMultiActions": true
+    },
+    {
+      "UUID": "com.smereddy.zoom.view",
+      "Name": "Toggle View",
+      "Tooltip": "Switch speaker/gallery view (Cmd+Shift+W)",
+      "Icon": "images/view",
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "images/view",
+          "TitleAlignment": "bottom",
+          "Title": "View"
+        }
+      ],
+      "SupportedInMultiActions": true
+    },
+    {
+      "UUID": "com.smereddy.zoom.leave",
+      "Name": "Leave Meeting",
+      "Tooltip": "Leave/end meeting (Cmd+W)",
+      "Icon": "images/leave",
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "images/leave",
+          "TitleAlignment": "bottom",
+          "Title": "Leave"
+        }
+      ],
+      "SupportedInMultiActions": true
+    },
+    {
+      "UUID": "com.smereddy.zoom.invite",
+      "Name": "Invite",
+      "Tooltip": "Open invite window (Cmd+I)",
+      "Icon": "images/invite",
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "images/invite",
+          "TitleAlignment": "bottom",
+          "Title": "Invite"
+        }
+      ],
+      "SupportedInMultiActions": true
+    }
+  ]
+}
